@@ -47,7 +47,7 @@ ARG PLAYWRIGHT_CLI_VERSION=0.1.25
 ARG MARKDOWNLINT_CLI2_VERSION=0.24.2
 # Orkastery (`ork`, pinned, npm): conducts Claude Code/Codex through verified
 # six-phase threads. Pure JS, no install scripts.
-ARG ORKASTERY_VERSION=0.6.10
+ARG ORKASTERY_VERSION=0.6.20
 # supercronic: cron for containers, runs as the box's non-root user (Debian's
 # cron daemon needs root). sha256 = the linux-arm64 asset digest of
 # https://github.com/aptible/supercronic/releases/tag/v<version>
