@@ -44,7 +44,7 @@ ARG LAZYGIT_VERSION=0.66.3
 # shell is baked at image build — see the install-browser RUN below.
 ARG PLAYWRIGHT_CLI_VERSION=0.1.25
 # markdownlint-cli2 (pinned, npm): agents lint markdown per repo AGENTS.md.
-ARG MARKDOWNLINT_CLI2_VERSION=0.24.2
+ARG MARKDOWNLINT_CLI2_VERSION=0.25.0
 # Orkastery (`ork`, pinned, npm): conducts Claude Code/Codex through verified
 # six-phase threads. Pure JS, no install scripts.
 ARG ORKASTERY_VERSION=0.6.10
