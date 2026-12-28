@@ -39,7 +39,7 @@ ARG ANTIGRAVITY_URL=https://storage.googleapis.com/antigravity-public/antigravit
 ARG ANTIGRAVITY_SHA512=dccea2eb455099f5175f0c87cc47b38fcefe4cb0cb44dea3927469bb4bbf68ac3c0b30fc04affb24c17e90959386a93c3785e8e4b8b1a3338ca4e4d57b80057b
 ARG GH_VERSION=2.105.0
 # lazygit (LazyVim's <leader>gg), pinned; verified against the release checksums.
-ARG LAZYGIT_VERSION=0.66.3
+ARG LAZYGIT_VERSION=0.69.0
 # @playwright/cli (browser automation CLI for pi UAT); its chromium headless
 # shell is baked at image build — see the install-browser RUN below.
 ARG PLAYWRIGHT_CLI_VERSION=0.1.25
